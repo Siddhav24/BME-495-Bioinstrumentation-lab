@@ -44,3 +44,65 @@ This repository contains LabVIEW projects and VIs developed for BME-495 Bioinstr
 
 #### Lab 2 Front Panel
 <img width="1002" height="942" alt="image" src="https://github.com/user-attachments/assets/936cf6c2-429a-4223-a107-b6c67256ca64" />
+
+---
+
+## Lab 3: The Electromyogram (EMG)
+
+**Objectives:**
+
+- Use the ETH-256C biopotential amplifier and C-ISO-256 isolated headstage to acquire surface EMG signals from the forearm flexor muscles.
+- Develop a LabVIEW-based acquisition, conditioning, and analysis system for EMG measurements.
+- Quantify the relationship between muscle force and EMG activity using RMS, ARV, and IEMG.
+- Analyze EMG signals in both the time and frequency domains.
+- Investigate frequency spectrum changes associated with muscle fatigue.
+
+### Front Panel & Block Diagram
+
+#### Lab 3 Block Diagram
+
+<img width="900" alt="Lab 3 Block Diagram" src="INSERT_IMAGE_LINK_HERE">
+
+#### Bandpass Filter Configuration
+
+<img width="600" alt="Bandpass Filter" src="INSERT_IMAGE_LINK_HERE">
+
+#### Bandstop Filter Configuration
+
+<img width="600" alt="Bandstop Filter" src="INSERT_IMAGE_LINK_HERE">
+
+#### Spectral Measurements Configuration
+
+<img width="600" alt="Spectral Measurements VI" src="INSERT_IMAGE_LINK_HERE">
+
+---
+
+### Experimental Setup
+
+#### Electrode Placement
+
+- Green lead (Ground): Wrist
+- Red lead (+): Upper forearm flexor muscle
+- Black lead (-): Middle forearm
+
+<img width="600" alt="Electrode Placement" src="INSERT_IMAGE_LINK_HERE">
+
+---
+
+### Representative EMG Signals
+
+#### Resting Condition
+
+<img width="700" alt="Resting EMG" src="INSERT_IMAGE_LINK_HERE">
+
+#### Low Muscle Contraction
+
+<img width="700" alt="Low Contraction EMG" src="INSERT_IMAGE_LINK_HERE">
+
+#### Maximum Muscle Contraction
+
+<img width="700" alt="Maximum Contraction EMG" src="INSERT_IMAGE_LINK_HERE">
+
+#### Muscle Fatigue
+
+<img width="700" alt="Fatigue EMG" 
