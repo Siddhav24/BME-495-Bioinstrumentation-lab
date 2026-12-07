@@ -47,6 +47,8 @@ This repository contains LabVIEW projects and VIs developed for BME-495 Bioinstr
 
 ---
 
+---
+
 ## Lab 3: The Electromyogram (EMG)
 
 **Objectives:**
@@ -61,19 +63,19 @@ This repository contains LabVIEW projects and VIs developed for BME-495 Bioinstr
 
 #### Lab 3 Block Diagram
 
-<img width="900" alt="Lab 3 Block Diagram" src="INSERT_IMAGE_LINK_HERE">
+<img width="468" height="312" alt="Lab 3 Block Diagram" src="https://github.com/user-attachments/assets/4567d06f-082d-4dc2-a61f-9b964eab2c6b" />
 
 #### Bandpass Filter Configuration
 
-<img width="600" alt="Bandpass Filter" src="INSERT_IMAGE_LINK_HERE">
+<img width="701" height="647" alt="Bandpass Filter" src="https://github.com/user-attachments/assets/aff5ff00-c9d8-463a-b1d9-23eeda830879" />
 
 #### Bandstop Filter Configuration
 
-<img width="600" alt="Bandstop Filter" src="INSERT_IMAGE_LINK_HERE">
+<img width="701" height="647" alt="Bandstop Filter" src="https://github.com/user-attachments/assets/1361f4db-30e5-4fed-b4c6-a84040d72b7a" />
 
 #### Spectral Measurements Configuration
 
-<img width="600" alt="Spectral Measurements VI" src="INSERT_IMAGE_LINK_HERE">
+<img width="701" height="647" alt="Spectral Measurements Configuration" src="https://github.com/user-attachments/assets/c2fbfe65-ea7d-4222-9a1e-622b858eeff4" />
 
 ---
 
@@ -85,7 +87,7 @@ This repository contains LabVIEW projects and VIs developed for BME-495 Bioinstr
 - Red lead (+): Upper forearm flexor muscle
 - Black lead (-): Middle forearm
 
-<img width="600" alt="Electrode Placement" src="INSERT_IMAGE_LINK_HERE">
+<img width="701" height="647" alt="Electrode Placement" src="https://github.com/user-attachments/assets/25dd3dab-b853-4bae-92c8-201492f58d38" />
 
 ---
 
@@ -93,16 +95,38 @@ This repository contains LabVIEW projects and VIs developed for BME-495 Bioinstr
 
 #### Resting Condition
 
-<img width="700" alt="Resting EMG" src="INSERT_IMAGE_LINK_HERE">
+<img width="524" height="315" alt="Resting EMG" src="https://github.com/user-attachments/assets/6712a438-f59a-4d76-a76d-c2154c59dc72" />
 
 #### Low Muscle Contraction
 
-<img width="700" alt="Low Contraction EMG" src="INSERT_IMAGE_LINK_HERE">
+<img width="524" height="316" alt="Low Contraction EMG" src="https://github.com/user-attachments/assets/b578dbbf-1376-4308-9022-ceb8ae865a2d" />
 
 #### Maximum Muscle Contraction
 
-<img width="700" alt="Maximum Contraction EMG" src="INSERT_IMAGE_LINK_HERE">
+<img width="646" height="387" alt="Maximum Contraction EMG" src="https://github.com/user-attachments/assets/c5caf1c8-9ea7-407d-8b1d-e83fbeaa81f2" />
 
 #### Muscle Fatigue
 
-<img width="700" alt="Fatigue EMG" 
+<img width="646" height="389" alt="Fatigue EMG" src="https://github.com/user-attachments/assets/e8116a48-fc43-49cd-a792-7959b541f8a0" />
+
+---
+
+### Results Summary
+
+| Condition | RMS (V) | ARV (V) | IEMG (V·s) | Median Frequency (Hz) |
+|------------|------------|------------|------------|------------|
+| Resting | 0.1644 | 0.0812 | 0.0731 | 60 |
+| Low Contraction | 0.1719 | 0.0990 | 0.0891 | 87 |
+| Fatigue | 0.1693 | 0.0988 | 0.0889 | 61 |
+| Maximum Contraction | 0.2072 | 0.1456 | 0.1310 | 80 |
+
+---
+
+### Key Findings
+
+- EMG amplitude increased with contraction intensity.
+- RMS, ARV, and IEMG increased as motor unit recruitment increased.
+- Maximum contraction produced the highest EMG amplitude and signal power.
+- Spectral power increased during muscular activation.
+- Median frequency decreased from 87 Hz during contraction to 61 Hz during fatigue.
+- Frequency-domain analysis provided a more sensitive measure of fatigue than visual inspection of the EMG waveform.
